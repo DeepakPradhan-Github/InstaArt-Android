@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="wrap_content"
+	android:background="@drawable/grey_bar">
+	 <!-- <ImageView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/header_background"
+        android:src="@drawable/aws_banner" >
+    </ImageView> -->
+    <TextView
+    	android:text="App Registration"
+    	android:layout_width="fill_parent"
+    	 android:background="@drawable/grey_bar"
+    	android:layout_height="wrap_content"
+    	android:textColor="@android:color/black"
+    	android:gravity="center_vertical|center_horizontal"
+    	android:textSize="18dp"
+    	android:textStyle="bold"
+    	android:padding="5dp">
+    </TextView>
+	<ScrollView 
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content">
+		<LinearLayout 
+			android:orientation="vertical"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+		    <TextView
+		    	android:text="The InstaArt is intended for use only by promotional product suppliers, distributors and reps. Please provide an industry identifier like a UPIC number. (see upic.org)"
+		    	android:textSize="15dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+		    
+		        <TextView
+		    	android:text="Two easy steps to Register"
+		    	android:textSize="18dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1" android:textStyle="bold"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+
+		        <TextView
+		    	android:text="1. Fill up registration form"
+		    	android:textSize="15dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+		        <TextView
+		    	android:text="2. Activate your account"
+		    	android:textSize="15dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	/>
+		            
+		             <TextView
+		    	android:text="STEP 1:"
+		    	android:textSize="18dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:textStyle="bold"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	/>
+		            		        
+		        <TextView
+		    	android:text="I am a promotional industry:"
+		    	android:textSize="15dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+		        
+		    <Spinner
+		    	android:id="@+id/newType"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </Spinner>
+		             
+		    <EditText
+		    	android:id="@+id/newUserName"
+		    	android:hint="User Name"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:inputType="text"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	android:imeOptions="actionNext">
+		    </EditText>
+		    
+		      <LinearLayout 
+				android:orientation="horizontal"
+				android:layout_width="fill_parent"
+				android:layout_height="fill_parent">
+				<Spinner
+			    	android:id="@+id/newUserType"
+			    	android:layout_width="150dp"
+			    	android:layout_height="wrap_content"
+			    	android:layout_marginTop="10dp"
+			    	android:layout_marginLeft="15dp"
+			    	android:layout_marginRight="5dp"
+			     >
+			    </Spinner>
+			    <EditText
+			    	android:id="@+id/newUserNumber"
+			    	android:minLines="1"
+			    	android:hint="User Number"
+			    	android:layout_width="125dp"
+			    	android:layout_marginTop="10dp"
+			    	android:inputType="text"
+			    	android:layout_height="wrap_content"
+			    	android:layout_marginRight="15dp"
+			    	android:imeOptions="actionNext" 
+			    	android:layout_marginLeft="5dp">
+			    </EditText>
+		    </LinearLayout>
+		    
+		           <EditText
+		    	android:id="@+id/pramotionalCode"
+		    	android:hint="HOW DID YOU HEAR ABOUT US"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:inputType="text"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	android:imeOptions="actionNext">
+		    </EditText>
+		          
+		            <TextView
+		    	android:text="Create your Login (Please double check):"
+		    	android:textSize="15dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+		          
+		        <EditText
+		    	android:id="@+id/newUserEmail"
+		    	android:hint="User Email"
+		    	android:layout_width="fill_parent"
+		    	android:layout_marginTop="10dp"
+		    	android:inputType="textEmailAddress"
+		    	android:minLines="1"
+		    	android:layout_height="wrap_content"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	android:imeOptions="actionNext">
+		    </EditText>
+		    <EditText
+		    	android:id="@+id/newUserPassword"
+		    	android:hint="PASSWORD"
+		    	android:layout_width="fill_parent"
+		    	android:minLines="1"
+		    	android:layout_height="wrap_content"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	android:imeOptions="actionNext"
+		    	android:inputType="text">
+		    </EditText>
+		         <TextView
+		    	android:text="Before this account  gets activated, you must click an activation link that we will send to your email. To get this link instantly via Text, enter your cellphone number:"
+		    	android:textSize="15dp"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+		      
+            <LinearLayout
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content"
+	        android:orientation="horizontal"
+	        android:paddingTop="0dip">
+		     <TextView
+		    	android:text="+1"
+		    	android:textSize="18dp"
+		    	android:layout_width="wrap_content"
+		    	android:layout_height="wrap_content"
+		    	android:minLines="1"
+		    	android:textColor="@android:color/black"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginLeft="15dp"
+		    	>
+		    </TextView>
+		    <EditText
+		    	android:id="@+id/newUserPhone"
+		    	android:hint="CELLPHONE NUMBER"
+		    	android:layout_width="fill_parent"
+		    	android:minLines="1"
+		    	android:maxLength="10"
+		    	android:layout_marginTop="10dp"
+		    	android:inputType="text|number"
+		    	android:layout_height="wrap_content"
+		    	android:layout_marginRight="15dp"
+		    	android:layout_marginLeft="10dp"
+		    	android:imeOptions="actionNext">
+		    </EditText>
+		    </LinearLayout>
+		    <ImageButton
+		    	android:id="@+id/newUserDone"
+		    	android:layout_width="wrap_content"
+		    	android:background="@drawable/cretaeaccbtn_selector"
+		    	android:layout_height="wrap_content"
+		    	android:layout_marginTop="10dp"
+		    	android:layout_marginBottom="10dp"
+		    	android:layout_marginRight="30dp"
+		    	android:layout_marginLeft="30dp">
+		    </ImageButton>
+	    </LinearLayout>
+    </ScrollView>   
+</LinearLayout>

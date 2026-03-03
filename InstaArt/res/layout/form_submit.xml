@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="@drawable/button_border">
+    
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom" 
+        android:padding="5dp">
+
+        <Button
+            android:id="@+id/detailsBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            
+            />
+
+        <Button
+            android:id="@+id/deliveryBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            />
+
+        <!-- <Button
+            android:id="@+id/imageBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:text="Image" /> -->
+    </LinearLayout>
+    <View
+    	android:layout_width="fill_parent"
+    	android:layout_height="1dp"
+    	android:background="@android:color/darker_gray">
+    </View>    
+    
+    <ScrollView android:id="@+id/scroll_layout" 
+     android:layout_width="match_parent"
+	 android:layout_height="match_parent">    
+	    <TableLayout 
+	        android:id="@+id/details_layout"
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="vertical"
+	    	android:padding="5dp">
+	        <TableRow android:id="@+id/type_job_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1">
+	    		<!-- <TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="TYPE OF JOB*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView> -->
+	    		<!-- <Spinner android:id="@+id/type_job_spnr" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:entries="@array/type_job_arr"
+	    		>
+	    		</Spinner>  -->   
+	    		<TextView android:id="@+id/type_job_tv" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"	    		   		
+	    		android:textSize="25dp"
+	    		android:textColor="#000000">
+	    		</TextView>
+	            
+	        </TableRow>
+	        <TableRow android:id="@+id/templates_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="NO.OF TEMPLATE*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/templates_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:inputType="number">
+	    		</EditText>  	            
+	        </TableRow>	        
+	        <TableRow android:id="@+id/po_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="PO#*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/po_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:inputType="number">
+	    		</EditText>  
+	            
+	        </TableRow>        
+	        <TableRow android:id="@+id/size_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="SIZE*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		  		
+		    	<LinearLayout android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:orientation="horizontal"
+	    		>	
+		    		<EditText android:id="@+id/size1_edtxt" 
+		    		android:layout_width="wrap_content"
+		    		android:layout_height="fill_parent"
+		    		android:layout_weight=".45"
+		    		android:inputType="number">
+		    		</EditText>
+		    		<TextView android:layout_width="wrap_content"
+		    		android:layout_height="match_parent"
+		    		android:layout_weight=".05"    		
+		    		android:text=" X"
+		    		android:textColor="#000000"
+		    		android:layout_gravity="center_vertical"
+		    		android:gravity="center_vertical">
+		    		</TextView>	    		
+		            <EditText android:id="@+id/size2_edtxt" 
+		            android:layout_width="wrap_content"
+		    		android:layout_height="fill_parent"
+		    		android:layout_weight=".45"
+		    		android:inputType="number">
+		    		</EditText>	    		
+		    	</LinearLayout>    		
+	    		
+	        </TableRow>
+	        <TableRow android:id="@+id/metric_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"    		
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView> 
+	    		<Spinner android:id="@+id/metric_spnr" 
+		    		android:layout_width="fill_parent"
+		    		android:layout_height="fill_parent"
+		    		android:layout_weight=".90"
+		    		android:entries="@array/metric_arr">
+		    		</Spinner>   
+	    	</TableRow>	
+	        <TableRow android:id="@+id/colors_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="COLORS*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<Spinner android:id="@+id/colors_spnr" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:entries="@array/color_arr">
+	    		</Spinner>  	            
+	        </TableRow>
+	        <TableRow android:id="@+id/sample_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="#OF SAMPLE*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<TextView android:id="@+id/sample_txtview" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:text="Single"
+	    		android:textColor="#000000">
+	    		</TextView>>  	            
+	        </TableRow>
+	        <TableRow android:id="@+id/imprint_location_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="IMPRINT LOCATION*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/imprint_location_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90">
+	    		</EditText>  	            
+	        </TableRow>
+	        <TableRow android:id="@+id/imprint_process_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="IMPRINT PROCESS*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<Spinner android:id="@+id/imprint_process_spnr"
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:entries="@array/imprint_process_arr">
+	    		</Spinner>    
+	            
+	        </TableRow>
+	        <TableRow android:id="@+id/cleanups_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="NO. OF CLEANUPS*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/cleanups_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:inputType="number">
+	    		</EditText>  
+	            
+	        </TableRow>
+	        <TableRow android:id="@+id/output_purpose_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="OUTPUT PURPOSE*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<Spinner android:id="@+id/output_purpose_spnr" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:entries="@array/output_purpose_arr">
+	    		</Spinner>    
+	            
+	        </TableRow>
+	        <TableRow android:id="@+id/output_format_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="OUTPUT FORMAT*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<Spinner android:id="@+id/output_format_spnr" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:entries="@array/output_format_arr">
+	    		</Spinner>    
+	            
+	        </TableRow>
+	        <TableRow android:id="@+id/resolution_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="OUTPUT RESOLUTION*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<Spinner android:id="@+id/resolution_spnr" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90"
+	    		android:entries="@array/output_resolution_arr">
+	    		</Spinner>  	            
+	        </TableRow>
+	        <TableRow android:id="@+id/threads_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="THREADS*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/threads_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90">
+	    		</EditText>  	            
+	        </TableRow>
+	        <TableRow android:id="@+id/expected_stitches_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="EXPECTED # OF STITCHES*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/expected_stitches_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90">
+	    		</EditText>  	            
+	        </TableRow>
+	        <TableRow android:id="@+id/embroidery_location_tabl_row" 
+	        android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:weightSum="1"
+	    	android:visibility="gone">
+	    		<TextView android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".10"
+	    		android:text="EMBROIDERY LOCATION*"
+	    		android:textColor="#000000"
+	    		android:layout_gravity="center_vertical"
+	    		android:gravity="center_vertical">
+	    		</TextView>
+	    		<EditText android:id="@+id/embroidery_location_edtxt" 
+	    		android:layout_width="match_parent"
+	    		android:layout_height="match_parent"
+	    		android:layout_weight=".90">
+	    		</EditText>  	            
+	        </TableRow>    
+	            
+	        <TableRow android:layout_width="match_parent"
+	    	android:layout_height="match_parent"
+	    	android:orientation="horizontal"
+	    	android:gravity="right"
+	    	android:layout_gravity="right"
+	    	android:layout_marginTop="10dp">
+	    		
+	            
+
+        <Button
+            android:id="@+id/back_btn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"            
+             android:background="@drawable/back_btn" />
+
+        <Button
+            android:id="@+id/call_us"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            
+             android:background="@drawable/call_us_btn" />
+
+        <Button
+            android:id="@+id/nextBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            
+             android:background="@drawable/next_btn" />
+    
+	    		<!-- <Button
+	            android:id="@+id/nextBtn"
+	            android:layout_width="0dp"
+	            android:layout_height="fill_parent"            
+	            android:text="  Next   "/> -->
+	    		
+	            
+	        </TableRow>            
+	    </TableLayout>
+    </ScrollView>    
+    <TableLayout
+        android:id="@+id/delivery_layout"
+        android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="vertical"
+    	android:padding="5dp">
+		<TableRow android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="horizontal"
+    	android:weightSum="1">
+    		<TextView android:layout_width="match_parent"
+    		android:layout_height="match_parent"
+    		android:layout_weight=".10"
+    		android:text="TURNAROUND TIME*"
+    		android:textColor="#000000"
+    		android:layout_gravity="center_vertical"
+    		android:gravity="center_vertical">
+    		</TextView>
+    		<Spinner android:id="@+id/turnaround_time_spnr" 
+    		android:layout_width="match_parent"
+    		android:layout_height="match_parent"
+    		android:layout_weight=".90"
+    		android:entries="@array/turnaround_time_arr">
+    		</Spinner>    
+            
+        </TableRow>
+        <TableRow android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="horizontal">
+    		<TextView android:layout_width="match_parent"
+    		android:layout_height="match_parent"
+    		android:layout_weight=".10"
+    		android:text="INSTRUCTION/COMMENTS*"
+    		android:textColor="#000000"
+    		android:layout_gravity="center_vertical"
+    		android:gravity="center_vertical">
+    		</TextView>
+    		<EditText android:id="@+id/comment_edtxt" 
+    		android:layout_width="match_parent"
+    		android:layout_height="100dp"
+    		android:layout_weight=".90"
+    		android:gravity="top">
+    		</EditText>            
+        </TableRow>  
+		<TableRow android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="horizontal"
+    	android:weightSum="1">
+    		<TextView android:layout_width="match_parent"
+    		android:layout_height="match_parent"
+    		android:layout_weight=".10"
+    		android:text="COUPON CODE"
+    		android:textColor="#000000"
+    		android:layout_gravity="center_vertical"
+    		android:gravity="center_vertical">
+    		</TextView>
+    		<EditText android:id="@+id/coupon_code_edtxt" 
+    		android:layout_width="match_parent"
+    		android:layout_height="match_parent"
+    		android:layout_weight=".90">
+    		</EditText>            
+        </TableRow>
+        <TableRow android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="horizontal"    	
+    	android:layout_marginTop="10dp">
+    	 
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"            
+             android:background="@drawable/back_btn" />
+
+        <Button
+            android:id="@+id/call_us"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            
+             android:background="@drawable/call_us_btn" />
+
+        <Button
+            android:id="@+id/sendBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            
+             android:background="@drawable/submit" />
+    
+    		<!-- <Button
+            android:id="@+id/backBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"            
+            android:text="  Back   "
+            android:layout_weight=".30"/>
+    		<TextView	        
+    	    android:layout_weight=".40" 
+        	android:layout_width="0dip"
+        	android:layout_height="fill_parent"
+        	/>  
+    		<Button
+            android:id="@+id/sendBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"            
+            android:text="  Send   "
+            android:layout_weight=".30"/> -->
+            
+        </TableRow>        
+                
+    </TableLayout>
+        
+    <!-- <TableLayout
+        android:id="@+id/image_layout"
+        android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="vertical">
+        <TableRow android:layout_width="match_parent"
+    	android:layout_height="match_parent"    	    	
+    	android:layout_marginTop="10dp">
+    		<ImageView android:id="@+id/image_iv" 
+    		android:layout_width="match_parent"
+    		android:layout_height="match_parent"    	    	
+    		android:layout_marginTop="10dp">
+            </ImageView>            
+        </TableRow>
+        <TableRow android:layout_width="match_parent"
+    	android:layout_height="match_parent"    	  	
+    	android:layout_margin="10dp"
+    	android:gravity="center"
+    	android:layout_gravity="center">
+    		<Button android:id="@+id/change_image_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:text="  Change Image "/>
+        	<Button android:id="@+id/show_form_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:text="  Enter Details "/>
+        </TableRow>
+    </TableLayout> -->
+        
+    
+</LinearLayout>    

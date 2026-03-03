@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"    
+    android:orientation="vertical" 
+    android:background="#FFFFFF">
+    
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"       
+        android:gravity="center_horizontal"
+        android:padding="5dp"
+        android:text="Welcome to InstaArt"
+        android:textColor="#373737"
+        android:textSize="25dp" 
+        android:textStyle="bold"
+        android:background="#d8dde1">
+    </TextView>
+
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"        
+        android:gravity="center_horizontal"        
+        android:text="The SNAP and GET ART App from AWS."
+        android:textColor="#1a1a1a"
+        android:textSize="11dp" 
+        android:layout_marginBottom="10dp">
+    </TextView>
+    
+    <TableLayout
+    android:id="@+id/tableLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginLeft="10dp"
+  	android:layout_marginRight="10dp">
+  	
+         	
+    <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+        android:background="@drawable/button_border_header"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/button3"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="Get Vector Art"
+            android:layout_gravity="right"
+        	android:gravity="right"
+        	android:textColor="#666666"
+        	/>
+        
+
+        <TextView
+            android:id="@+id/button4"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text=" In 4 Easy Steps"
+            android:layout_gravity="left"
+        	android:gravity="left"
+        	android:textColor="#666666"/>
+    </TableRow>
+  </TableLayout>
+    
+    <TableLayout
+    android:id="@+id/tableLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginLeft="10dp"
+  	android:layout_marginRight="10dp">
+  	
+
+    <TableRow
+        android:id="@+id/tableRow3"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+        android:background="#ededed">
+
+        <Button
+            android:id="@+id/button1"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="1.  Snap   "
+            android:layout_gravity="center_horizontal"
+        	android:gravity="center_horizontal"
+        	android:background="@drawable/button_border_box"
+        	android:padding="10dp"
+        	android:textColor="#7f7f7f"/>
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="3. Submit "
+            android:layout_gravity="center_horizontal"
+        	android:gravity="center_horizontal"
+        	android:background="@drawable/button_border_box"
+        	android:padding="10dp"
+        	android:textColor="#7f7f7f"/>
+    </TableRow>
+
+    <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+       android:background="#ededed">
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="2. Specify"
+            android:layout_gravity="center_horizontal"
+        	android:gravity="center_horizontal"
+        	android:background="@drawable/button_border_box"
+        	android:padding="10dp"
+        	android:textColor="#7f7f7f"/>
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="4. Receive"
+            android:layout_gravity="center_horizontal"
+        	android:gravity="center_horizontal"
+        	android:background="@drawable/button_border_box"
+        	android:padding="10dp"
+        	android:textColor="#7f7f7f"/>
+    </TableRow>
+</TableLayout>
+    
+    <!-- <TableLayout 
+  android:id="@+id/tableLayout1"
+  android:layout_width="fill_parent"
+  android:layout_height="wrap_content"
+  android:layout_marginLeft="10dp"
+  android:layout_marginRight="10dp"
+  android:background="@drawable/grey_bar">
+  
+      <TableRow
+      android:id="@+id/tableRow1"
+      android:layout_width="fill_parent"
+      android:layout_height="wrap_content"
+      android:gravity="center_horizontal"
+      android:layout_gravity="center_horizontal"
+      android:layout_marginTop="5dp">
+            
+          <TextView
+          android:id="@+id/textView1"
+          android:layout_column="0"
+          android:text="Get Vector Art In 4 Easy Steps"          
+          android:padding="5dp"          
+          android:textColor="#000000"
+          android:textStyle="bold">
+        </TextView>
+      
+      </TableRow>    
+
+    <TableRow
+      android:id="@+id/tableRow1"
+      android:layout_width="fill_parent"
+      android:layout_height="wrap_content" 
+      android:layout_margin="10dp"     
+     >
+
+        <TextView
+          android:id="@+id/textView1"
+          android:layout_column="0"          
+          android:text="1.	Snap"
+          android:paddingLeft="25dp"         
+          android:textColor="#000000"
+          >
+        </TextView>
+
+        <TextView
+          android:id="@+id/textView2"
+          android:layout_column="1"
+          android:text="3. Submit"
+          
+          android:layout_marginLeft="5dp"
+          android:textColor="#000000">
+        </TextView>
+
+    </TableRow>
+	<TableRow
+      android:id="@+id/tableRow1"
+      android:layout_width="fill_parent"
+      android:layout_height="wrap_content"
+      android:layout_margin="10dp"
+      >
+
+        <TextView
+          android:id="@+id/textView1"
+          android:layout_column="0"
+          
+          android:text="2.	Secify"
+          android:paddingLeft="25dp"          
+          android:textColor="#000000">
+        </TextView>
+
+        <TextView
+          android:id="@+id/textView2"
+          android:layout_column="1"
+          android:text="4. Receive"          
+          android:layout_marginLeft="5dp"
+          android:textColor="#000000">
+        </TextView>
+
+    </TableRow>
+</TableLayout> --> 
+    
+<!--     <ImageView -->
+<!-- 	android:id="@+id/img" -->
+<!-- 	android:layout_width="wrap_content" -->
+<!-- 	android:layout_height="wrap_content"	 -->
+<!-- 	android:src="@drawable/steps" -->
+<!-- 	android:paddingLeft="10dp" -->
+<!-- 	android:paddingRight="10dp"/> -->
+
+	<TableLayout
+    android:id="@+id/tableLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginLeft="10dp"
+  	android:layout_marginRight="10dp"
+  	android:layout_marginTop="20dp"
+  	android:background="@drawable/button_border_box">
+  	
+         	
+    <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+        android:background="@drawable/button_border_header"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/button3"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="User Login"
+            android:layout_gravity="center"
+        	android:gravity="center"
+        	android:textColor="#666666"/>      
+
+        
+    </TableRow>  
+    <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"       
+        android:padding="2dp">       
+
+        <EditText
+	        android:id="@+id/edt_username"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:hint="NAME / USER ID"            
+        	android:gravity="center"
+        	android:textColor="#000000"/>
+    </TableRow>
+     <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"       
+        android:padding="2dp">       
+
+        <EditText
+	        android:id="@+id/edt_password"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"                    
+        	android:gravity="center"
+        	android:textColor="#000000"
+        	android:hint="******"
+	        android:imeOptions="actionDone"
+	        android:inputType="textPassword"/>
+    </TableRow>  
+    <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"       
+        android:padding="2dp">       
+
+        <TextView
+            android:id="@+id/forgot_passwd_tv"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="Forgot your details?"
+            android:layout_gravity="left"
+        	android:gravity="left"
+        	android:textColor="#999999"/>
+        
+
+        <TextView
+            android:id="@+id/btnRegister"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" 
+            android:text="Register "
+            android:layout_gravity="right"
+        	android:gravity="right"
+        	android:textColor="#999999"/>
+    </TableRow>  
+    <TableRow
+        android:id="@+id/tableRow4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"       
+        android:padding="2dp"
+        android:layout_marginLeft="70dp"
+        android:layout_marginRight="70dp">       
+
+        <Button
+	 	    android:id="@+id/btn_signin"
+            android:layout_weight="1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"                    
+        	android:gravity="center"
+        	android:textColor="#000000"
+        	android:text="Log In"/>
+    </TableRow>  
+    
+  </TableLayout>
+
+<!-- 	<TableLayout  -->
+<!--   android:id="@+id/tableLayout1" -->
+<!--   android:layout_width="fill_parent" -->
+<!--   android:layout_height="wrap_content" -->
+<!--   android:layout_marginLeft="10dp" -->
+<!--   android:layout_marginRight="10dp" -->
+<!--   android:background="@drawable/grey_bar"> -->
+  
+<!--       <TableRow -->
+<!--       android:id="@+id/tableRow1" -->
+<!--       android:layout_width="fill_parent" -->
+<!--       android:layout_height="wrap_content" -->
+<!--       android:gravity="center_horizontal" -->
+<!--       android:layout_gravity="center_horizontal" -->
+<!--       android:layout_marginTop="5dp"> -->
+        
+<!--           <TextView -->
+<!--           android:id="@+id/textView1" -->
+<!--           android:layout_column="0" -->
+<!--           android:text="User Login"           -->
+<!--           android:padding="5dp"           -->
+<!--           android:textColor="#000000" -->
+<!--           android:layout_gravity="center_horizontal" -->
+<!--           android:gravity="center_horizontal"> -->
+<!--         </TextView> -->
+              
+<!--       </TableRow> -->
+      
+<!--       <TableRow -->
+<!--       android:id="@+id/tableRow1" -->
+<!--       android:layout_width="fill_parent" -->
+<!--       android:layout_height="wrap_content" -->
+<!--       android:gravity="center_horizontal" -->
+<!--       android:layout_gravity="center_horizontal" -->
+<!--       android:layout_marginTop="5dp"> -->
+<!--           <EditText -->
+<!-- 	        android:id="@+id/edt_username" -->
+<!-- 	        android:layout_width="fill_parent" -->
+<!-- 	        android:layout_height="wrap_content" -->
+<!-- 	        android:paddingLeft="30dp" -->
+<!-- 	        android:paddingRight="30dp"	         -->
+<!-- 	        android:hint="NAME / USER ID" -->
+<!-- 	        android:imeOptions="actionNext" -->
+<!-- 	        android:inputType="textEmailAddress" -->
+<!-- 	        android:maxLines="1"  -->
+<!-- 	        android:paddingTop="10dp"> -->
+<!-- 	    	</EditText>   -->
+<!--       </TableRow> -->
+      
+<!--       <TableRow -->
+<!--       android:id="@+id/tableRow1" -->
+<!--       android:layout_width="fill_parent" -->
+<!--       android:layout_height="wrap_content" -->
+<!--       android:gravity="center_horizontal" -->
+<!--       android:layout_gravity="center_horizontal" -->
+<!--       android:layout_marginTop="5dp"> -->
+<!--           <EditText   -->
+<!-- 	    	android:id="@+id/edt_password" -->
+<!-- 	        android:layout_width="fill_parent" -->
+<!-- 	        android:layout_height="wrap_content" -->
+<!-- 	        android:paddingLeft="30dp" -->
+<!-- 	        android:paddingRight="30dp"      -->
+<!-- 	        android:hint="******" -->
+<!-- 	        android:imeOptions="actionDone" -->
+<!-- 	        android:inputType="textPassword"> -->
+<!-- 	        </EditText>	 -->
+<!--       </TableRow> -->
+      
+<!--       <TableRow -->
+<!--       android:id="@+id/tableRow1" -->
+<!--       android:layout_width="fill_parent" -->
+<!--       android:layout_height="wrap_content" -->
+<!--       android:gravity="center_horizontal" -->
+<!--       android:layout_gravity="center_horizontal" -->
+<!--       android:layout_marginTop="5dp"> -->
+<!--           <Button -->
+<!-- 	        android:id="@+id/btn_signin" -->
+<!-- 	        android:layout_width="288dp" -->
+<!-- 	        android:layout_height="wrap_content" -->
+<!-- 	        android:paddingLeft="30dp" -->
+<!-- 	        android:paddingRight="30dp" -->
+<!-- 	        android:layout_marginTop="5dp" -->
+<!-- 	        android:gravity="center_vertical|center_horizontal"  -->
+<!-- 	        android:text="Sign In"/> -->
+<!--       </TableRow>   -->
+      
+<!--       <TableRow -->
+<!--       android:id="@+id/tableRow1" -->
+<!--       android:layout_width="fill_parent" -->
+<!--       android:layout_height="wrap_content" -->
+<!--       android:gravity="center_horizontal" -->
+<!--       android:layout_gravity="center_horizontal" -->
+<!--       android:layout_marginTop="5dp"> -->
+<!--           <Button -->
+<!--         android:id="@+id/btnRegister" -->
+<!--         android:layout_width="280dp" -->
+<!--         android:layout_height="wrap_content" -->
+<!--        android:paddingLeft="30dp" -->
+<!-- 	        android:paddingRight="30dp" -->
+<!--         android:layout_marginTop="5dp" -->
+<!--         android:gravity="center_vertical|center_horizontal"  -->
+<!--         android:text="Register"/> -->
+      
+<!--       </TableRow> -->
+          
+<!--    </TableLayout>  -->
+	
+
+    
+</LinearLayout>

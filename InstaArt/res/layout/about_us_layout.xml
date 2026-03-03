@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="@drawable/button_border_box"
+    android:padding="10dp">
+    
+    <TextView android:id="@+id/text" 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="About Us" 
+    android:textColor="#000000"
+    android:textSize="20dp"/>
+    
+    <ScrollView android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+	    <LinearLayout 
+	    android:layout_width="match_parent"
+	    android:layout_height="match_parent"
+	    android:orientation="vertical">
+    
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="We have built our space on the foundations of Truth, Trust and Integrity”.ArtworkServicesUSA has two state-of-the art offshore facilities in Mumbai capable of delivering internet, artwork, embroidery digitizing and technology based solutions for clients across the world. Our facilities boast of an ideal and conducive working environment for our creative employees to flourish and make their mark. Our sales offices are located in USA and UK. We have laid an emphasis on providing each facility with the ideal software and hardware environments to deliver top quality digitizing service solutions to each client." 
+		    android:textColor="#000000"/>
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Market Coverage:" 
+		    android:textColor="#000000"/>
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="North America, Canada, UK, Europe, Australia and India.
+			Delivery Locations: Mumbai HO (The Great Oasis) – 10,000 sq. ft." 
+		    android:textColor="#000000"/>
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Delivery Locations: Mumbai HO (The Great Oasis) – 10,000 sq. ft." 
+		    android:textColor="#000000"/>
+		</LinearLayout>
+	</ScrollView>  
+
+</LinearLayout>

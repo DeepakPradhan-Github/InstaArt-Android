@@ -1,0 +1,530 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"  
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:background="@drawable/button_border_box">
+	<LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:background="@drawable/button_border_header">
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:background="@drawable/back_btn" 
+            android:layout_margin="10dp"/>
+
+        <TextView
+            android:id="@+id/deliveryBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="     Job Details" 
+            android:textColor="#000000"/>
+
+        <!--
+             <Button
+            android:id="@+id/imageBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:text="Image" />
+        -->
+    </LinearLayout>	
+    
+	<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginTop="2dp"
+    android:layout_marginBottom="2dp"
+    android:orientation="vertical">
+        <ImageView
+        android:id="@+id/prodIconImage"
+		android:layout_width="175dp"
+		android:layout_height="175dp"
+		android:layout_marginTop="3dp" 
+		android:layout_marginLeft="3dp"
+		android:src="@drawable/lauching_logo"
+		android:layout_gravity="center_horizontal">		
+		</ImageView>
+		
+        <TableLayout android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="3dp" 
+		android:layout_marginLeft="10dp">
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		>
+    		
+    		    <TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="JOB ID"
+	 			android:textSize="16sp" >
+				</TextView>
+				
+				<TextView 
+	 			android:id="@+id/jobIdTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Product Name"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp">
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="JOB TYPE"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/jobTypeTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Product Code" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		>
+    		
+    		    <TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="PO"
+	 			android:textSize="16sp" >
+				</TextView>
+	
+				<TextView 
+	 			android:id="@+id/poTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="PO"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp">
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="DATE SENT"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/dateSendTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Product Code" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Output Format"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/outputFormatTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Output Format" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>			
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="JOB STATUS"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/jobStatusTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="JOB STATUS" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>	
+		
+            
+            
+        </TableLayout>
+	    
+	</LinearLayout>
+	<!-- <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginTop="2dp"
+    android:layout_marginBottom="2dp"
+    android:orientation="horizontal"    
+   
+    android:weightSum="100">   
+ 			<ImageView
+            android:id="@+id/prodIconImage"
+			android:layout_width="80dp"
+			android:layout_height="80dp"
+			android:layout_marginTop="3dp" 
+			android:layout_marginLeft="3dp"			
+			android:layout_weight="30">
+			
+			</ImageView>
+
+		<TableLayout 
+    	android:layout_width="match_parent"
+    	android:layout_height="wrap_content"
+    	android:orientation="vertical" 
+    	android:layout_marginLeft="20dp"
+    	android:layout_marginTop="3dp" 
+    	android:layout_weight="80">
+    		<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		>
+    		
+    		    <TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="JOB ID"
+	 			android:textSize="16sp" >
+				</TextView>
+	
+				<TextView 
+	 			android:id="@+id/jobIdTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Product Name"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp">
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="DATE SENT"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/dateSendTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Product Code" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="JOB TYPE"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/jobTypeTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Product Code" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="JOB STATUS"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/jobStatusTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Product Code" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>			
+		</TableLayout>				
+	</LinearLayout>
+	<LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"     
+    android:orientation="horizontal">   
+		<TableLayout 
+    	android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+    	android:orientation="vertical" 
+    	android:layout_marginLeft="20dp"
+    	android:layout_marginTop="3dp" 
+    	android:layout_weight="80">
+    		<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		>
+    		
+    		    <TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="PO"
+	 			android:textSize="16sp" >
+				</TextView>
+	
+				<TextView 
+	 			android:id="@+id/poTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="PO"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp">
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="No Of Cleanups"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/noOfCleanupsTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="No Of Cleanups" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Output Purpose"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/outputPurposeTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Output Purpose" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="File Resolution"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/resolutionTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="File Resolution" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Output Format"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/outputFormatTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Output Format" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Turnaround Time"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/turnaroundTimeTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Turnaround Time" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Instruction"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/instructionTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Instruction" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Coupon Code"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/couponCodeTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Coupon Code" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content">
+				<TextView	 			 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	 			
+	 			android:textColor="#515151"
+	 			android:text="Job Status"
+	 			android:textSize="16sp" >
+				</TextView>
+				<TextView 
+	 			android:id="@+id/jobStatusTxtView" 
+	 			android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	  			android:text="Job Status" 
+	  			android:textColor="#515151"
+	 			android:textSize="16sp" 
+	 			android:layout_marginLeft="5dp"> 			
+				</TextView>
+			</TableRow>			
+		</TableLayout>				
+	</LinearLayout> -->
+	<LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        >
+
+        
+
+        <Button
+            android:id="@+id/call_us"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            
+             android:background="@drawable/call_us_btn" 
+             android:layout_alignParentBottom="true"/>
+        
+        <Button
+            android:id="@+id/back_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"            
+             android:background="@drawable/back_btn" 
+             android:layout_alignParentBottom="true"
+             android:visibility="invisible"/>
+
+        <Button
+            android:id="@+id/downloadImageBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"            
+             android:background="@drawable/edit_job_btn" 
+             android:layout_alignParentBottom="true"/>
+    </LinearLayout>
+	
+	<!-- <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom" 
+        android:padding="5dp">
+
+        <Button
+            android:id="@+id/editJobBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:text="Edit Job" />   
+
+        <Button
+            android:id="@+id/downloadImageBtn"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:text="Download Image" />
+    </LinearLayout> -->
+</LinearLayout>

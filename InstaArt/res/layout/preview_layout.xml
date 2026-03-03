@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="@drawable/button_border"
+    android:weightSum="100">
+    
+    <LinearLayout android:id="@+id/upperUploadFileLayout" 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginTop="2dp"
+    android:layout_marginBottom="2dp"
+    android:orientation="vertical"    
+    android:background="@drawable/button_border_box"  
+    android:layout_weight=".45"> 
+    
+        <TextView android:id="@+id/upper_header"
+            android:layout_width="fill_parent"
+            android:layout_height="20dp"
+            android:background="@drawable/blank_top_heading"
+            android:text="" 
+            android:textColor="#000000"
+            android:textSize="15dp"
+            android:paddingLeft="5dp"/>
+        
+        <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"    
+    android:orientation="horizontal"> 
+
+    
+
+		<TableLayout 
+    	android:layout_width="wrap_content"
+    	android:layout_height="wrap_content"
+    	android:orientation="vertical" 
+    	android:layout_marginLeft="20dp"
+    	android:layout_marginTop="1dp" 
+    	android:layout_weight="80">
+    				
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:layout_marginTop="1dp" 
+    		android:id="@+id/upper_camera_tabl_row">
+				<Button
+		        android:id="@+id/upperCameraBtn"
+		        android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"		        
+		        android:background="@drawable/camera"		        
+		        android:layout_margin="1dp"/>				
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:layout_marginTop="1dp" 
+    		android:id="@+id/upper_camera_txt_tabl_row">
+				<TextView 
+				android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	 			android:text="Use Camera"
+	 			android:textColor="#000000"/>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:id="@+id/upper_gallery_tabl_row">
+				<Button
+		        android:id="@+id/upperGalleryBtn"		        
+		       	android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"	
+	 			android:background="@drawable/gallery"  
+		        
+		        android:layout_margin="1dp"/>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:layout_marginTop="1dp" 
+    		android:id="@+id/upper_gallery_txt_tabl_row">
+				<TextView 
+				android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	 			android:text="Use Gallery"
+	 			android:textColor="#000000"/>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:id="@+id/upper_changeImage_tabl_row"
+    		android:visibility="gone">
+				<Button
+		        android:id="@+id/upperChangeImgBtn"		        
+		       	android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+		        android:text="Change Image"/>
+			</TableRow>	
+		</TableLayout>
+		<ImageView
+            android:id="@+id/upperProdIconImage"
+			android:layout_width="175dp"
+			android:layout_height="125dp"
+			android:layout_marginTop="1dp" 
+			android:layout_marginLeft="1dp"			
+			android:layout_weight="30"
+			android:background="@drawable/upload_image"
+			android:layout_margin="5dp">			
+		</ImageView>
+	</LinearLayout>			
+	</LinearLayout>
+
+    <LinearLayout android:id="@+id/lowerUploadFileLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" 
+    android:layout_marginTop="2dp"
+    android:layout_marginBottom="2dp"
+    android:orientation="vertical"    
+    android:background="@drawable/button_border_box"   
+    android:layout_weight=".45">
+        <TextView android:id="@+id/lower_header"
+            android:layout_width="fill_parent"
+            android:layout_height="20dp"
+            android:background="@drawable/blank_top_heading"
+            android:text="" 
+            android:textColor="#000000"
+            android:textSize="15dp"
+            android:paddingLeft="5dp"/>
+        
+        <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"    
+    android:orientation="horizontal">  			
+
+		<TableLayout 
+    	android:layout_width="match_parent"
+    	android:layout_height="wrap_content"
+    	android:orientation="vertical" 
+    	android:layout_marginLeft="20dp"
+    	android:layout_marginTop="3dp" 
+    	android:layout_weight="80">			
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:id="@+id/lower_camera_tabl_row">
+				<Button
+		        android:id="@+id/lowerCameraBtn"
+		        android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"		        
+		        android:background="@drawable/camera"		        
+		        android:layout_margin="1dp"/>
+			</TableRow>
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:layout_marginTop="1dp" 
+    		android:id="@+id/lower_camera_txt_tabl_row">
+				<TextView 
+				android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	 			android:text="Use Camera"
+	 			android:textColor="#000000"/>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:id="@+id/lower_gallery_tabl_row">
+				<Button
+		        android:id="@+id/lowerGalleryBtn"		        
+		       	android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+		        android:background="@drawable/gallery"	        
+		        android:layout_margin="1dp"/>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:layout_marginTop="1dp" 
+    		android:id="@+id/lower_gallery_txt_tabl_row">
+				<TextView 
+				android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+	 			android:text="Use Gallery"
+	 			android:textColor="#000000"/>
+			</TableRow>	
+			<TableRow android:layout_width="match_parent"
+    		android:layout_height="wrap_content"
+    		android:id="@+id/lower_changeImage_tabl_row"
+    		android:visibility="gone">
+				<Button
+		        android:id="@+id/lowerChangeImgBtn"		        
+		       	android:layout_width="fill_parent" 
+	 			android:layout_height="wrap_content"
+		        android:text="Change Image"/>
+			</TableRow>	
+		</TableLayout>
+
+		<ImageView
+		    android:id="@+id/lowerProdIconImage"
+		    android:layout_width="186dp"
+		    android:layout_height="125dp"
+		    android:layout_margin="5dp"
+		    android:layout_marginLeft="1dp"
+		    android:layout_marginTop="1dp"
+		    android:background="@drawable/upload_image" >
+			
+		</ImageView>
+	</LinearLayout>				
+ </LinearLayout>
+ 
+	
+	
+        <!-- <Button
+        android:id="@+id/imageUploadBtn"
+        android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"		        
+        android:text="  NEXT   "
+      	android:layout_gravity="center">
+      	</Button> -->
+      	
+      	<LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        >
+
+        <Button
+            android:id="@+id/back_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"            
+             android:background="@drawable/back_btn" 
+             android:layout_alignParentBottom="true"/>
+
+        <Button
+            android:id="@+id/call_us"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            
+             android:background="@drawable/call_us_btn" 
+             android:layout_alignParentBottom="true"/>
+
+        <Button
+            android:id="@+id/imageUploadBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            
+             android:background="@drawable/next_btn" 
+             android:layout_alignParentBottom="true"/>
+    </LinearLayout>
+    
+
+</LinearLayout>

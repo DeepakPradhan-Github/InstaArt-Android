@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="@drawable/button_border_box">
+    
+    <ImageView
+            android:id="@+id/upperProdIconImage"
+			android:layout_width="60dp"
+			android:layout_height="40dp"			
+			android:background="@drawable/logo"
+			android:layout_margin="10dp"
+			android:layout_gravity="center_horizontal">			
+		</ImageView>
+    
+   
+    
+	<TextView android:layout_width="fill_parent"
+	    android:layout_height="wrap_content"
+	    android:text="Welcome to InstaArt"
+	    android:textColor="#666666"
+	    android:textSize="24dp"
+ 		android:textStyle="bold"
+	    android:gravity="center"
+	    android:padding="5dp"/> 
+	    
+	<Button
+        android:id="@+id/sendArt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        
+        android:layout_margin="20dp"
+        android:background="@drawable/send_job_button"/>
+	<Spinner android:id="@+id/type_job_spnr" 
+	android:layout_width="0dp"
+	android:layout_height="0dp"
+	android:entries="@array/type_job_arr"
+	android:visibility="gone">
+	</Spinner>  
+    
+    <!-- <TextView android:layout_width="fill_parent"
+	    android:layout_height="wrap_content"
+	    android:text=""
+	    android:textColor="#000000"
+	    android:textSize="12dp"
+	    android:gravity="center"
+	    android:padding="5dp"/> -->
+    
+	<Button
+        android:id="@+id/viewJobHistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        
+        android:layout_margin="20dp"
+        android:background="@drawable/view_job_button"/>	 
+    
+    
+    <!-- <Button
+        android:id="@+id/cameraBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:text="1.	UPLOAD IMAGE FROM CAMERA"
+        android:layout_margin="20dp"/>
+    
+    <TextView android:layout_width="fill_parent"
+	    android:layout_height="wrap_content"
+	    android:text="OR"
+	    android:textColor="#000000"
+	    android:textSize="12dp"
+	    android:gravity="center"
+	    android:padding="5dp"/>
+    
+	<Button
+        android:id="@+id/galleryBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:text="2.	UPLOAD IMAGE FROM GALLERY"
+        android:layout_margin="20dp"/>
+	
+	<Button
+            android:id="@+id/viewJobHistory"
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:text="View Art" /> -->
+</LinearLayout>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="@drawable/button_border_box">
+    
+    <TextView android:id="@+id/text" 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Help" 
+    android:textColor="#000000"
+    android:textSize="20dp"
+    android:padding="10dp"/>
+
+    <TextView android:id="@+id/text" 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Help FAQ’s" 
+    android:textColor="#000000"
+    android:textSize="15dp"
+    android:padding="10dp"/>
+    
+    <ScrollView android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+	    <LinearLayout 
+	    android:layout_width="match_parent"
+	    android:layout_height="match_parent"
+	    android:orientation="vertical">
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Q.1 What is InstaArt App ?"		
+		    android:textColor="#000000"
+		    android:paddingLeft="10dp"
+		    android:paddingRight="10dp"/>
+		     <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="InstaArt is a mobile app from ArtworkservicesUSA that provides for a new way to specify and submit vector art jobs to us in this mobile age. You can now submit jobs on the road or from your customer location using your smartphone. InstaArt app is available for iPhone and Android"	
+		    android:textColor="#000000"
+		     android:paddingLeft="10dp"
+		    android:paddingRight="10dp"
+		    android:paddingBottom="10dp"/>
+		
+		         <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Scenario 1"		
+		    android:textColor="#000000"
+		   android:paddingLeft="10dp"
+		    android:paddingRight="10dp"
+		    />
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="You are with your customer who has sketched out the art idea to be printed on the promotional product. Take out your smartphone, using the InstaArt App take a snap of the sketch, provide brief instructions and click on submit. Your art job is submitted to our servers and you will get back the required print ready file within 48 hours."		
+		    android:textColor="#000000"
+		   android:paddingLeft="10dp"
+		    android:paddingRight="10dp"
+		    android:paddingBottom="10dp"/>
+		    
+		    
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Scenario 2"
+		    android:textColor="#000000"
+		      android:paddingLeft="10dp"
+		    android:paddingRight="10dp"/>
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Your customer has emailed you the reference/input file for the art job which you read on a mobile phone. Save it  to your mobile phone. Launch the InstaArt app. Upload the saved file using the app along with your instructions and you are done. No need to wait till you reach office and log on to your computer and submit the job for processing. Save time and get your job done faster."
+		    android:textColor="#000000"
+		     android:paddingLeft="10dp"
+		    android:paddingRight="10dp"
+		    android:paddingBottom="10dp"/>
+		    
+		    
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Q2. How do I  know the art job status of jobs I have submitted?"		
+			android:textColor="#000000"
+		     android:paddingLeft="10dp"
+		    android:paddingRight="10dp"/>
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Click the View Job button and you will see a  list of art jobs that you have submitted. Against each job, you will the status of the job – received, under process, completed. You will get an alert in the notification area on your mobile phone when the job is completed and the completed file is available for download."		
+			android:textColor="#000000"
+		     android:paddingLeft="10dp"
+		    android:paddingRight="10dp"
+		    android:paddingBottom="10dp"/>
+		    
+		    
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="Q3.How do I download view the proof of completed file and download the completed job file?"
+		     android:paddingLeft="10dp"
+		    android:paddingRight="10dp"		    
+		    android:textColor="#000000"/>
+		    <TextView 
+		    android:layout_width="match_parent"
+		    android:layout_height="wrap_content"
+		    android:text="When you click on the job in the job list. You will be shown a .jpg image of the completed file for proofing purpose which you can view on your mobile screen. If you are ok with the proof, you can hit the download file to download the file on your mobile, or you can hit the forward button to email the download link to your pc or your printer’s pc"
+		     android:paddingLeft="10dp"
+		    android:paddingRight="10dp"
+		    android:paddingBottom="10dp"
+		    android:textColor="#000000"/>
+		    
+		    </LinearLayout>
+	</ScrollView>	    
+
+</LinearLayout>

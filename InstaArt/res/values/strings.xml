@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="hello">Hello World, InstaArtActivity!</string>
+    <string name="app_name">InstaArt</string>
+    <string-array name="type_job_arr">
+        <item >Select Type Of Job</item>
+        <item>Vector Art</item>        
+        <item>Image Editing</item>
+        <item>Digitizing</item>
+        <item>Virtual Samples</item>
+        <item>Product Templates</item>        
+    </string-array>
+    <string-array name="color_arr">
+        <item >No. of Colors</item>
+        <item >1</item>
+        <item >2</item>
+        <item >3</item>
+        <item >4</item>
+        <item >5</item>
+    </string-array>
+    <string-array name="imprint_process_arr">
+        <item >Select Imprint Process</item>
+        <item >Screen</item>
+        <item >Decal</item>
+        <item >Hot Stamped</item>
+        <item >Emboridery</item>
+        <item >Pad</item>
+        <item >Emboss/Deboss</item>
+        <item >Transfer</item>
+        <item >Laser Engraved</item>
+        <item >Sublimation</item>
+        <item >Puff</item>
+        <item >Flexographic</item>
+        <item >Etch</item>
+        <item >Others</item>
+                   
+    </string-array>
+    <string-array name="output_format_arr">
+        <item>Select Output Format</item>
+        <item >Corel Draw(.CDR)</item>
+        <item>Post Script(.EPS)</item>
+        <item >Illustrator(.AI)</item>
+        <item >Windows Meta File(.WMF)</item>
+        <item >Corel WordPerfect Graphic(.CGM)</item>
+        <item >DXF-Auto CAD(.DXF)</item>
+        <item >Portable Network Graphic(.PNG)</item>
+        <item >Windows Bitmap(.BNP)</item>
+        <item >Corel Photopaint Image(.CPT)</item>
+        <item >Compuserve Bitmap(.GIF)</item>
+        <item >JPEG Bitmap(.JPEG)</item>
+        <item >Adode Photoshop(.PSD)</item>
+        <item >Scitex CT Bitmap(.SCT)</item>
+        <item >Targa Bitmap(.TGA)</item>
+        <item >Tiff Bitmap(.TIF)</item>
+        <item >Paint Brush(.PCX)</item>
+        <item >Adobe Portable Document(.PDF)</item>
+        <item >Other</item>
+        <item >N/A</item>
+        <item >DST</item>        
+    </string-array>
+    
+    <string-array name="turnaround_time_arr">
+        <item >Select Turnaround Time</item>
+        <item >Standard > 24Hrs</item>
+        <item >Urgent</item>
+        <item >N/A</item>
+    </string-array>
+    <string-array name="metric_arr">
+        <item >as per actual</item>
+        <item >inches</item>
+        <item >mm</item>
+        <item >cm</item>        
+    </string-array>    
+    <string-array name="output_purpose_arr">
+        <item >Select Output Purpose</item>
+        <item >Website</item>
+        <item >Flyres</item>
+        <item >Catalog</item>
+    </string-array>
+    <string-array name="output_resolution_arr">
+        <item >Select Resolution</item>
+        <item >100</item>
+        <item >200</item>
+        <item >300</item>
+        <item >400</item>
+        <item >500</item>
+    </string-array>
+    <string-array name="registration_type">
+        <item>UPIC</item>
+        <item>SAGE</item>
+        <item>ASI</item>
+        <item>PPAI</item>
+    </string-array>
+    <string-array name="user_tyep">
+        <item>Distributor</item>
+        <item>Supplier</item>
+        <item>Multi Line</item>
+        <item>Sales Associate</item>
+        <item>Internal CSR</item>
+    </string-array>
+    
+    <color name="unselected_tab">
+       #ededed
+    </color>
+    
+    <color name="selected_tab">
+       #666666
+    </color>
+
+</resources>
